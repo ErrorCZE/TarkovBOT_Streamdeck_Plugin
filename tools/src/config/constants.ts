@@ -62,7 +62,7 @@ export const INTERVALS = {
 
 export const TARKOV_TIME_MULTIPLIER = 7;
 export const TARKOV_TIME_OFFSET_MS = 12 * 60 * 60 * 1000;
-export const TARKOV_TIMEZONE = "Europe/Moscow";
+export const TARKOV_TIMEZONE = "UTC";
 
 export const SETTINGS_FILE_PATH = path.join(process.cwd(), "user_settings.json");
 

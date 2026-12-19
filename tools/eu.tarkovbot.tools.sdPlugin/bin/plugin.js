@@ -9250,7 +9250,7 @@ const INTERVALS = {
 };
 const TARKOV_TIME_MULTIPLIER = 7;
 const TARKOV_TIME_OFFSET_MS = 12 * 60 * 60 * 1000;
-const TARKOV_TIMEZONE = "Europe/Moscow";
+const TARKOV_TIMEZONE = "UTC";
 const SETTINGS_FILE_PATH = path.join(process.cwd(), "user_settings.json");
 const DEFAULT_USER_SETTINGS = Object.freeze({
     map_autoupdate_check: false,
